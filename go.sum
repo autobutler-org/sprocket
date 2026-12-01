@@ -1,7 +1,7 @@
 github.com/gen2brain/gav1d v0.4.0 h1:rE6U1Nc5J6bvw1qVsC/zoK8MlJakOxM72Vs2v8WQuAw=
 github.com/gen2brain/gav1d v0.4.0/go.mod h1:5tgr8NUHPGhwU8PcIMDnP1iESRIsxYRgm/HAUg8WwlY=
-github.com/gen2brain/h265 v0.3.0 h1:0i5fMqqzsu9eL4o6F1Dp/HBChIQfK+nhuw1/u/ir/TQ=
-github.com/gen2brain/h265 v0.3.0/go.mod h1:xR/WG8zUmzFC4GpeiRwBX/ERtlu3hamQcAgD76/8rcI=
+github.com/gen2brain/h265 v0.3.1 h1:0zI4ERGSDxncwCmBKUphnO6+7hfafaugINsgkdOBJnI=
+github.com/gen2brain/h265 v0.3.1/go.mod h1:xR/WG8zUmzFC4GpeiRwBX/ERtlu3hamQcAgD76/8rcI=
 github.com/rcarmo/go-264 v0.0.0-20261123203908-3e1e54c3cb41 h1:ZFGhsfaYllg6tdw9u54cCOZTDSEiLlOL6ryEa2DQa6o=
 github.com/rcarmo/go-264 v0.0.0-20261123203908-3e1e54c3cb41/go.mod h1:3VOB625E/ceyQZy0FTCGoDujYj2pFdHPuiwXXhZ/JSk=
 golang.org/x/image v0.48.0 h1:1AvuPcuoOTJpA7s4VZ5umrb90T3So0rkB/bSGmxkxik=
