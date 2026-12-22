@@ -1,6 +1,6 @@
 module github.com/autobutler-org/sprocket
 
-go 1.27.1
+go 1.27.5
 
 require (
 	github.com/gen2brain/gav1d v0.4.0
